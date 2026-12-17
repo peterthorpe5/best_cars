@@ -1,5 +1,15 @@
 # Best Cars — reliability evidence explorer
 
+**No installation needed:** open [Best_Cars.html](offline/Best_Cars.html) on GitHub,
+select **Download raw file** (the down arrow), then double-click the downloaded
+file. It works offline in a modern browser on Windows, macOS or Linux. The GitHub
+source preview does not run the app.
+
+The [offline edition](offline/README.md) includes the verified data, interactive
+plots, adjustable ranking weights and **?** explanations. Choose **Compare** to
+start with the Volkswagen T-Roc, Toyota Corolla and Audi Q2, or **Find a car**
+to explore other models. Use the Python app below to acquire fresh data.
+
 An interactive **Streamlit** app and reproducible Python pipeline for comparing car reliability evidence. Version 3.3 corrects diagnostic eligibility and comparison-group handling, improves chart colours and labels, and adds age-separated horizontal distributions and a rank matrix. It includes model search, shortlists, comparisons, age/mileage graphics, source disagreement, safety context, provenance and expandable methods help.
 
 Mac installation and overlay instructions are in [docs/MAC_INSTALL.md](docs/MAC_INSTALL.md). Saved-data browsing does not import PDF/native cryptography dependencies. ADAC PDF acquisition is an optional `pdf` extra.
