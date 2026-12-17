@@ -1745,6 +1745,399 @@ dialog::backdrop {
     display: inline-block;
   }
 }
+/* Local guides stay alongside the numbers, including on narrow displays. */
+.baseline,
+.guidekey {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 17px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #405b67;
+}
+.guidekey strong,
+.baseline strong {
+  color: #153c44;
+  font-weight: 660;
+}
+.guidekey strong.positive {
+  color: #00685b;
+}
+.baseline {
+  padding: 10px 13px;
+  background: #f0f6f7;
+  border-radius: 8px;
+  gap: 5px 19px;
+}
+.baseline + .scroll {
+  margin-top: 10px;
+}
+#list .baseline {
+  margin: 14px 0 10px;
+}
+.benchhead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+.benchhead h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.scorepanel .srchead {
+  display: block;
+  font-weight: 510;
+  font-size: 11.5px;
+  margin-top: 4px;
+  color: #516a75;
+}
+.scorepanel th,
+.scorepanel td {
+  font-variant-numeric: tabular-nums;
+}
+.scorepanel th {
+  padding-block: 10px;
+  vertical-align: top;
+}
+.scorepanel .modelcell button {
+  font-weight: 620;
+}
+.metricnum {
+  display: inline-block;
+  font-weight: 680;
+  font-size: 14px;
+  color: #143744;
+}
+.offset {
+  display: inline-block;
+  vertical-align: 1px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 5px;
+  margin-left: 6px;
+  color: #455e68;
+  background: #edf2f4;
+}
+.offset.plus {
+  background: #e0f5ef;
+  color: #00685a;
+}
+.offset.minus {
+  background: #fff0e1;
+  color: #8b4308;
+}
+.noresult {
+  font-weight: 600;
+  color: #536975;
+}
+.rankwhy {
+  font-size: 11.5px;
+  white-space: normal;
+  max-width: 180px;
+  line-height: 1.45;
+  color: #714614;
+}
+.scorepanel tfoot th,
+.scorepanel tfoot td {
+  position: static;
+  background: #edf4f6;
+  border-top: 1px solid #d9e5e9;
+  border-bottom: 0;
+  vertical-align: top;
+  color: #264a55;
+  font-weight: 610;
+  font-size: 12.5px;
+}
+.scorepanel tfoot small {
+  display: block;
+  line-height: 1.5;
+  margin-top: 3px;
+  font-size: 11.5px;
+  font-weight: 460;
+}
+.scorepanel tfoot .sdnum {
+  font-weight: 500;
+  color: #48636e;
+}
+.comparison + .comparison {
+  margin-top: 17px;
+}
+.comparison > h3 {
+  margin: 6px 0 10px;
+}
+.scorepanel .stub {
+  white-space: normal;
+  min-width: 120px;
+}
+.stub small {
+  font-weight: 500;
+}
+.guidekey {
+  background: #f4f8f9;
+  padding: 11px 13px;
+  border-radius: 8px;
+}
+.guidekey + p,
+.bench-note {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.ranktab .vsscore .offset {
+  margin: 2px 0 0;
+  font-weight: 550;
+  font-size: 11px;
+  line-height: 1.3;
+}
+#list .bench-note {
+  margin: 6px 0;
+}
+.ratebench {
+  color: #385769;
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.by-age td:has(.ratebench) {
+  background: #f1f7f8;
+}
+.rate-table .bench-note {
+  margin: 12px 0;
+}
+.by-age td button {
+  font-weight: 640;
+}
+.by-age .ratebench b {
+  color: #173c49;
+}
+.by-age td {
+  font-variant-numeric: tabular-nums;
+}
+.ratebench small {
+  display: block;
+  font-weight: 420;
+  color: #4c6772;
+  font-size: 11.5px;
+}
+#dialog .ratebench {
+  margin-bottom: 6px;
+}
+.scorepanel .scroll,
+.rate-table .scroll {
+  border-radius: 8px;
+}
+.scorepanel .short {
+  font-weight: 580;
+  color: #633a08;
+}
+.direction {
+  font-weight: 630;
+  color: #006b60;
+}
+.method .keytable td,
+.method .keytable th {
+  white-space: normal;
+  vertical-align: top;
+  line-height: 1.55;
+}
+.method .keytable td:first-child {
+  font-weight: 620;
+  width: 25%;
+}
+.ranktab .place {
+  font-variant-numeric: tabular-nums;
+}
+.scorepanel .settings {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #445e6a;
+}
+.settings a {
+  font-weight: 620;
+}
+.guidekey span {
+  min-width: 0;
+}
+#ratePlot details .bench-note,
+#analysis details .bench-note {
+  margin: 10px 0;
+}
+.scorepanel .modelcell,
+.scorepanel .modelcell button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.scorepanel .modelcell {
+  max-width: 215px;
+}
+.scorepanel .modelcell button {
+  text-align: left;
+}
+.scorepanel tfoot .count {
+  white-space: nowrap;
+}
+@media (max-width: 385px) {
+  .ranktab th:nth-child(3) {
+    white-space: normal;
+  }
+  .ranktab .name {
+    min-width: 68px;
+  }
+  .ranktab td.name button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .ranktab td.chartcell {
+    min-width: 38px;
+  }
+  .ranktab td:first-child,
+  .ranktab th:first-child {
+    padding-left: 0;
+  }
+}
+@media (min-width: 761px) and (max-width: 1060px) {
+  .scorepanel .comparison table {
+    table-layout: fixed;
+    white-space: normal;
+  }
+  .scorepanel .comparison th,
+  .scorepanel .comparison td {
+    padding-inline: 5px;
+    overflow-wrap: break-word;
+  }
+  .scorepanel .comparison th:first-child {
+    width: 16%;
+  }
+  .scorepanel .comparison .stub {
+    min-width: 0;
+  }
+  .scorepanel .comparison .srchead {
+    white-space: normal;
+  }
+  .scorepanel .comparison .count {
+    display: block;
+  }
+  .scorepanel .statsep {
+    display: none;
+  }
+  .scorepanel tfoot small {
+    font-size: 11px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1140px) {
+  .scorepanel td,
+  .scorepanel th {
+    padding-inline: 7px;
+  }
+  .scorepanel .offset {
+    display: block;
+    width: max-content;
+    margin: 3px 0 0;
+  }
+  .scorepanel tfoot .sdnum {
+    display: block;
+  }
+}
+@media (max-width: 760px) {
+  .scorepanel .comparison .scroll {
+    overflow: visible;
+  }
+  .scorepanel .comparison table,
+  .scorepanel .comparison tbody,
+  .scorepanel .comparison tfoot {
+    display: block;
+    white-space: normal;
+  }
+  .scorepanel .comparison thead {
+    position: absolute;
+    clip-path: inset(50%);
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+  }
+  .scorepanel .comparison tr {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 11px 6px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 9px;
+  }
+  .scorepanel .comparison td,
+  .scorepanel .comparison th {
+    border: 0;
+    padding: 0;
+    grid-column: span 2;
+    min-width: 0;
+  }
+  .scorepanel .comparison td:first-child,
+  .scorepanel .comparison tfoot th {
+    grid-column: 1/-1;
+  }
+  .scorepanel .comparison tbody td:nth-child(2),
+  .scorepanel .comparison tbody td:nth-child(3),
+  .scorepanel .comparison tbody td:nth-child(n + 7) {
+    grid-column: span 3;
+  }
+  .scorepanel .comparison [data-label]::before {
+    display: block;
+    content: attr(data-label);
+    font-size: 11px;
+    font-weight: 580;
+    color: #49626f;
+    line-height: 1.45;
+    margin-bottom: 4px;
+  }
+  .scorepanel .comparison .offset {
+    display: block;
+    width: max-content;
+    margin: 3px 0 0;
+  }
+  .scorepanel .comparison tfoot tr {
+    background: #edf4f6;
+  }
+  .scorepanel .comparison tfoot .skipstat {
+    display: none;
+  }
+  .scorepanel .comparison tfoot td:nth-child(3) {
+    grid-column: 1/-1;
+  }
+  .scorepanel tfoot td:nth-child(n + 4) .sdnum,
+  .scorepanel tfoot td:nth-child(n + 4) .count {
+    display: block;
+  }
+  .scorepanel tfoot td:nth-child(n + 4) .statsep {
+    display: none;
+  }
+  .scorepanel .comparison tbody td:first-child {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+    max-width: none;
+  }
+  .scorepanel .comparison tbody td:first-child button {
+    font-size: 14px;
+    text-align: left;
+  }
+  .scorepanel .comparison .stub {
+    min-width: 0;
+  }
+  .scorepanel .comparison tfoot .stub small {
+    display: inline;
+    margin-left: 6px;
+  }
+  .baseline {
+    gap: 5px 13px;
+  }
+  .baseline .bench-label {
+    flex-basis: 100%;
+  }
+}
 </style>
 </head>
 <body>
@@ -1817,6 +2210,36 @@ const Engine = (() => {
   const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
   const sum = (xs) => xs.reduce((a, b) => a + b, 0);
   const matches = (m, q) => !q || m.keys.some((k) => k.includes(clean(q)));
+  /**
+   * Summarise the complete set of observed model values, with one vote per model.
+   * Blank entries never become zero. Suppress spread when no peer is available.
+   */
+  function describe({ values }) {
+    const xs = values.filter(Number.isFinite).sort((a, b) => a - b);
+    const n = xs.length;
+    const average = mean(xs);
+    const median = n ? (xs[(n - 1) >> 1] + xs[n >> 1]) / 2 : null;
+    const sd = n > 1 ? Math.sqrt(sum(xs.map((v) => (v - average) ** 2)) / n) : null;
+    return { n, mean: average, median, sd };
+  }
+  /** Combined scores belong to one rank group. Source scores require actual results. */
+  function reference({ profiles, block }) {
+    const pool = [...profiles];
+    return {
+      score: describe({ values: block.map((p) => p.score) }),
+      ...Object.fromEntries(
+        sources.map((s) => [s, describe({ values: pool.map((p) => p.part[s].raw) })]),
+      ),
+    };
+  }
+  /** Keep each source, observation year, report and age separate, even in a mixed list. */
+  function cohortStats({ context, metric, minimum = 0 }) {
+    if (!["rate", "value", "peer"].includes(metric)) throw Error("Unknown cohort measure.");
+    const models = context.rows.filter(
+      (r) => r.m.kind === "series" && (r.n == null || r.n >= minimum),
+    );
+    return describe({ values: models.map((r) => r[metric]) });
+  }
   /** Wilson score interval in percentage points; absent samples are never imputed. */
   function wilson({ x, n }) {
     if (x == null && n == null) return null;
@@ -2026,6 +2449,9 @@ const Engine = (() => {
   }
   return {
     unpack,
+    describe,
+    reference,
+    cohortStats,
     rank,
     wilson,
     cohort,
@@ -2348,9 +2774,29 @@ const Engine = (() => {
   }
 
   const terms = {
+    stats: [
+      "Mean, median and standard deviation",
+      "The mean is the arithmetic average. The median is the middle value after sorting (the average of the middle two for even counts), so extreme results affect it less. SD (standard deviation) describes how spread out the model results are. A larger SD means more variation between models. It does not measure uncertainty in the mean. N counts models, not individual cars, tests or breakdowns.",
+    ],
+    scorekey: [
+      "How to read the scores",
+      "Higher scores are better. Each source score averages a model’s percentiles for its available age groups. A score near 90 means a strong relative position, not that 90% of vehicles passed. The overall score combines the sources using your chosen weights. Rank 1 is best. A dash means no result.",
+    ],
+    benchmark: [
+      "Which models are compared?",
+      "The overall mean uses all ranked models under your current settings, including your selected cars if they qualify. In Matched mode each group has a separate benchmark. A source column uses every individual model with a measured score from that source for the chosen ages and test cut-off, including unranked models. In a matched group, source comparisons stay inside that group.",
+    ],
+    ratekey: [
+      "Comparing rates fairly",
+      "Lower rates are better. Each benchmark uses individual model series in the same source, report, observation year and age or registration group. Each model has equal weight. The figures describe a typical model, not the chance of failure for a randomly chosen vehicle. A percentage point is the difference between two percentages: 4% versus 6% is 2 percentage points lower.",
+    ],
+    rowcount: [
+      "What counts towards a rank?",
+      "A row is one age or registration group in one weighted source. A two-year band, such as ages 4–5, counts as one row if it overlaps your age range. It can summarise thousands of vehicles. Coverage is the share of the selected weight backed by at least one result. A model can have 100% coverage but too few rows to qualify. Sources marked ‘Not weighted’ are shown for context only.",
+    ],
     rank: [
       "How the ranking works",
-      "Higher means a better result relative to cars in the same source, report and age or registration cohort. Each source gets its own average percentile. The sliders determine how much each average counts. This is a comparison of published results, not a predicted chance of a trouble-free car.",
+      "Rank 1 is best. Higher scores mean better results relative to cars in the same source, report and age or registration cohort. Each source gets its own average percentile. The sliders determine how much each average counts. This is a comparison of published results, not a predicted chance of a trouble-free car.",
     ],
     weights: [
       "Score weights",
@@ -2358,15 +2804,15 @@ const Engine = (() => {
     ],
     adac: [
       "ADAC · roadside breakdowns",
-      "Germany. ADAC counts attended breakdowns per 1,000 registered vehicles, by year of first registration. A flat starter battery can trigger a call-out. A low breakdown rate is favourable. The 1,000 is a scale, not the actual number of vehicles studied.",
+      "Germany. ADAC counts attended breakdowns per 1,000 registered vehicles, by year of first registration. A flat starter battery can trigger a call-out. Lower breakdown rates are better. Higher ADAC scores are better. The 1,000 is a scale, not the actual number of vehicles studied.",
     ],
     traficom: [
       "Traficom · failed inspections",
-      "Finland. A failed periodic inspection counts once even if it finds several faults. The published percentage is rounded; the interval plot calculates failures ÷ tests × 100 from the recorded counts. The same vehicle can appear more than once.",
+      "Finland. A failed periodic inspection counts once even if it finds several faults. The published percentage is rounded; the interval plot calculates failures ÷ tests × 100 from the recorded counts. The same vehicle can appear more than once. Lower failure rates are better. Higher Traficom scores are better.",
     ],
     tuv: [
       "TÜV · significant defects",
-      "Germany. Share of inspected vehicles with significant defects, taken from the Car-Recalls.eu tables in two-year age bands. Mean mileage describes these vehicles; it is not the denominator. The tables do not give the number inspected per model.",
+      "Germany. Share of inspected vehicles with significant defects, taken from the Car-Recalls.eu tables in two-year age bands. Mean mileage describes these vehicles; it is not the denominator. The tables do not give the number inspected per model. Lower defect rates are better. Higher TÜV scores are better.",
     ],
     age: [
       "Age at observation",
@@ -2398,11 +2844,11 @@ const Engine = (() => {
     ],
     score: [
       "Why this score?",
-      "For each source, average the peer percentiles of the selected cohorts. Multiply by the normalised weight and add the contributions, using full precision. Rates in different units are never added. A score of 80 does not mean 80% of cars passed.",
+      "Higher is better on the 0–100 scale. For each source, average the peer percentiles of the selected cohorts. Multiply by the normalised weight and add the contributions, using full precision. Rates in different units are never added. A score of 80 does not mean 80% of cars passed.",
     ],
     peer: [
       "Peer percentile",
-      "For N entries in the same cohort, sort published rates low to high, give tied entries their average rank r, and compute 100 × (N − r) ÷ (N − 1). A lower rate gives a higher percentile. All ties give 50. Cohorts of fewer than five entries are left unscored.",
+      "Higher is better: 100 is the best possible position, 50 is the midpoint and 0 is the worst possible position. For N entries in the same cohort, sort published rates low to high, give tied entries their average rank r, and compute 100 × (N − r) ÷ (N − 1). A lower rate gives a higher percentile. If all rates are equal, each gets 50. Cohorts of fewer than five entries are left unscored.",
     ],
     coverage: [
       "Evidence coverage",
@@ -2480,8 +2926,20 @@ const Engine = (() => {
     const [title, body] = terms[key],
       p = profile();
     let more = "";
+    if (key === "stats")
+      more = `<p>Each model counts once. SD uses the whole comparison set (divide by N). For one model there is no spread to compare, so SD is omitted. Missing results do not count as zero.</p>
+        <p>For example, if the average score is 50 and the SD is 15, a score of 65 sits one SD above the mean. This does not assume a bell curve or establish a significant difference.</p>
+        <div class="callout"><b>Different questions:</b> SD describes variation between models. A 95% Wilson interval describes sampling uncertainty in a single model’s inspection failure rate.</div>`;
+    if (key === "scorekey" || key === "benchmark")
+      more = `<p>${key === "scorekey" ? terms.benchmark[1] : terms.scorekey[1]}</p>
+        <p>Search, make, shortlist and page size do not change the reference sets. Age bands count if they overlap your chosen ages. A source with no weight still has a reference for context. Missing sources can contribute an assumed 50 to an eligible broad score. That assumption never enters the source averages.</p>
+        <div class="callout">The difference is the model’s score minus its column mean. For example, a score of 72 against 60 is +12 points (better). It describes the comparison, not a prediction. Differences use unrounded values.</div>`;
+    if (key === "ratekey")
+      more = `<p>In Failure rates, the minimum test count also applies to the model average. In Compare and Data, every individual series in that cohort counts. Search, shortlist and display limits do not change these averages.</p>
+        <p>Traficom rate plots use the actual failed/test counts. Data uses the published rounded rates. Peer percentiles use published rates and the original benchmark, which can include grouped labels. The displayed means and SDs exclude grouped labels and make totals.</p>
+        <div class="callout">Raw percentage rates have SD in percentage points. ADAC rates and their SD are in breakdowns per 1,000 vehicles. Percentile differences are in points. Differences alone do not establish statistical significance.</div>`;
     if (
-      src.includes(key) ||
+      (page === "rank" && src.includes(key)) ||
       ["score", "weights", "rank", "missing", "coverage", "strict"].includes(key)
     ) {
       const ids = src.includes(key) ? [key] : src;
@@ -2514,7 +2972,7 @@ const Engine = (() => {
       );
     if (p.known.length < p.need)
       return `Only ${p.known.length} of ${p.need} required sources available.`;
-    return `Only ${p.used.length} of ${o.cohorts} required observations available.`;
+    return `${p.used.length} of ${o.cohorts} required rows.`;
   }
 
   function range(id, label, key, value, min, max, step = 1, c = "var(--teal)") {
@@ -2696,11 +3154,16 @@ const Engine = (() => {
    })
    .join("")}</div></section>`;
     const scenarios = presetNames.map(([v, label]) => {
-      const q = E.rank({ db, options: { ...o, weights: presets[v] } }).profiles.get(m.i);
+      const scenario = E.rank({ db, options: { ...o, weights: presets[v] } });
+      const q = scenario.profiles.get(m.i);
+      const stats = E.describe({
+        values: groupOf({ ranking: scenario, profile: q }).map((p) => p.score),
+      });
       return [
         button("preset", label, "", "link", `data-v="${v}"`),
         ...src.map((s) => presets[v][s] + "%"),
         fmt(q.score, 2),
+        compactStats({ stats, digits: 2 }),
         q.rank ? `${q.rank} / ${q.size}` : "—",
       ];
     });
@@ -2708,13 +3171,25 @@ const Engine = (() => {
       `<div class="spread actions"><h2>${esc(m.name)} · score breakdown ${hint("score")}</h2>${addBtn(m.i, true)}</div>
  ${breakdown(p)}
  <h3>How much do priorities matter? ${hint("sensitivity")}</h3>
- ${table(["Preset", ...src.map((s) => srcName[s]), "Score", "Rank"], scenarios)}
+ <p class="bench-note">Percentages show the weight given to each source. Compare the score with the mean for the models ranked under that preset${o.strict ? " in this car’s matched group" : ""}.</p>
+ ${table(["Preset", ...src.map((s) => srcName[s]), "Score / 100", "Model mean " + hint("stats"), "Rank · 1 best"], scenarios)}
  <p class="small">Same age window and evidence rules. Select a preset to apply it. The score is a peer comparison, not a probability.</p>`;
   }
   function breakdown(p) {
+    const block = groupOf({ ranking: result, profile: p });
+    const refs = referenceFor({ ranking: result, block });
     return (
+      `<p class="bench-note"><b class="direction">Higher scores are better (0–100).</b> A source score averages age-group percentiles. Score × weight gives its contribution. ${hint("scorekey")}</p>` +
       table(
-        ["Source", "Ages", "Rows", "Peer score " + hint("peer"), "Share", "Points"],
+        [
+          "Source",
+          "Ages",
+          "Rows",
+          "Source score " + hint("peer"),
+          "Model mean " + hint("stats"),
+          "Weight",
+          "Points",
+        ],
         src.map((s) => {
           const a = p.part[s];
           return [
@@ -2722,12 +3197,13 @@ const Engine = (() => {
             span(a.set),
             int(a.set.length),
             a.raw == null ? (p.share[s] && !o.strict ? "50 assumed" : "—") : fmt(a.raw, 2),
+            compactStats({ stats: refs[s], digits: 2 }),
             pct(100 * p.share[s], 2),
             !p.share[s] || (!a.set.length && o.strict) ? "—" : fmt(a.points, 2),
           ];
         }),
       ) +
-      `<div class="callout">${!p.rank ? exclusion(p) : `<b>${fmt(p.score, 2)} points</b> · ${int(p.used.length)} observations · ${pct(p.coverage * 100)} of weight observed. ${o.strict ? "Only this group is comparable." : `Missing-source range: ${fmt(p.low, 2)}–${fmt(p.high, 2)} points, possible rank ${p.best}–${p.worst}. ${hint("missing")}`}`}</div><p class="small">Sources use different outcomes and age ranges. Each row contributes equally within its source. All figures are rounded for display.</p>`
+      `<div class="callout">${!p.rank ? exclusion(p) : `<b>${fmt(p.score, 2)} points</b>${difference({ value: p.score, baseline: refs.score, digits: 2 })} vs mean ${fmt(refs.score.mean, 2)} · ${int(p.used.length)} observations · ${pct(p.coverage * 100)} of weight observed. ${o.strict ? "Only this group is comparable." : `Missing-source range: ${fmt(p.low, 2)}–${fmt(p.high, 2)} points, possible rank ${p.best}–${p.worst}. ${hint("missing")}`}`}</div><p class="small">Sources use different outcomes and age ranges. Each row contributes equally within its source. All figures are rounded for display.</p>`
     );
   }
   function rowsRank() {
@@ -2751,10 +3227,10 @@ const Engine = (() => {
   const sortHead = (label, k, state) =>
     button(
       "sort",
-      label + (state.sort === k ? (state.dir === 1 ? " ↑" : " ↓") : ""),
+      label + (state.sort === k ? (state.dir === 1 ? " ▲" : " ▼") : ""),
       "",
       "bare",
-      `data-v="${k}"`,
+      `data-v="${k}" title="Sort by ${esc(label)}${state.sort === k ? (state.dir === 1 ? " · currently ascending" : " · currently descending") : ""}"`,
     );
   function renderList() {
     const list = rowsRank(),
@@ -2859,8 +3335,14 @@ const Engine = (() => {
             : src.map((s) => sourceKey(s)).join("") +
               '<span><i class="dot absent"></i>Assumed</span>' +
               hint("missing");
+    const standard = E.describe({ values: block.map((p) => p.score) });
     $("list").innerHTML =
-      `<div class="legend ranklegend">${legend}</div><div class="scroll"><table class="ranktab"><thead><tr><th>${sortHead("Rank", "rank", st)}</th><th>${sortHead("Model", "name", st)}</th><th>${st.plot === "heat" ? "A / F / T" : "Score · 0–100"} ${hint(st.plot === "heat" ? "peer" : "score")}</th><th class="num">${sortHead("Score", "score", st)}</th><th class="minor">${sortHead("Coverage", "coverage", st)} ${hint("coverage")}</th><th class="minor">Ages</th><th aria-label="Comparison selection"></th></tr></thead><tbody>
+      summaryBar({
+        stats: standard,
+        label: o.strict ? "Matched group · score / 100" : "All ranked models · score / 100",
+      }) +
+      `<p class="bench-note"><b class="direction">Higher scores are better. Rank 1 is best.</b> +/− is the difference from the mean in points. Coverage describes the evidence, not reliability. ${hint("scorekey")}</p>
+      <div class="legend ranklegend">${legend}</div><div class="scroll"><table class="ranktab"><thead><tr><th>${sortHead("Rank", "rank", st)}</th><th>${sortHead("Model", "name", st)}</th><th>${st.plot === "heat" ? "A / F / T" : "Score · 0–100"} ${hint(st.plot === "heat" ? "peer" : "score")}</th><th class="num">${sortHead("Score", "score", st)}</th><th class="minor">${sortHead("Coverage", "coverage", st)} ${hint("coverage")}</th><th class="minor">Ages</th><th aria-label="Comparison selection"></th></tr></thead><tbody>
  ${list
    .slice(st.start, st.start + st.show)
    .map((p) => {
@@ -2873,7 +3355,7 @@ const Engine = (() => {
          )
          .join("\n") +
        `\n${p.used.length} rows · ${pct(p.coverage * 100)} observed`;
-     return `<tr data-select="${p.m.i}" class="${p.m.i === selected ? "selected" : ""}"><td class="place">${p.rank}</td><td class="name">${modelLink(p.m.i)}</td><td class="chartcell" ${tipAttr(tip)}>${rankBar(p, st.plot)}</td><td class="score num">${fmt(p.score)}</td><td class="minor"><span class="pill ${p.missing.length ? "warn" : ""}" ${tipAttr(p.missing.length ? "Missing: " + p.missing.map((s) => srcName[s]).join(", ") : "All active sources observed")}>${p.known.length}/${p.active.length} · ${pct(p.coverage * 100, 0)}</span></td><td class="minor">${span(p.used)}</td><td>${addBtn(p.m.i)}</td></tr>`;
+     return `<tr data-select="${p.m.i}" class="${p.m.i === selected ? "selected" : ""}"><td class="place">${p.rank}</td><td class="name">${modelLink(p.m.i)}</td><td class="chartcell" ${tipAttr(tip)}>${rankBar(p, st.plot)}</td><td class="score num">${fmt(p.score)}<small class="vsscore">${difference({ value: p.score, baseline: standard })}</small></td><td class="minor"><span class="pill ${p.missing.length ? "warn" : ""}" ${tipAttr(p.missing.length ? "Missing: " + p.missing.map((s) => srcName[s]).join(", ") : "All active sources observed")}>${p.known.length}/${p.active.length} · ${pct(p.coverage * 100, 0)}</span></td><td class="minor">${span(p.used)}</td><td>${addBtn(p.m.i)}</td></tr>`;
    })
    .join("")}</tbody></table></div>${pages(st, n)}
  <p class="tipline">${o.strict ? "Ranks apply only within this group." : "Broad ranks can mix ages. Missing sources use 50 before weighting."} Search and make filters keep original ranks. Select a row for its profile.</p>`;
@@ -3013,14 +3495,235 @@ const Engine = (() => {
   function pointDetails(r) {
     const c = r.c,
       p = result.profiles.get(r.m.i);
+    const published = page === "data";
+    const metric = published ? "value" : "rate";
+    const stats = E.cohortStats({ context: c, metric, minimum: page === "rates" ? rates.min : 0 });
+    const scaleInfo = measure({ source: c.s });
+    const shown = published ? fmt(r.value) + scaleInfo.suffix : rate(r);
     modal(
       r.m.name,
-      `<p>${sourceKey(c.s)} · ${outcomes[c.s]} · age ${c.age}</p><h3 class="bignum">${rate(r)}</h3>
- <p>${r.n ? `${int(r.x)} failures in ${int(r.n)} tests. 95% Wilson interval: <b>${r.interval.map((x) => pct(x, 2)).join("–")}</b>. The source reports ${pct(r.value)} after rounding.` : "Published rate. Model counts are unavailable, so no interval can be calculated."}</p>
- <p>${r.peer == null ? "No percentile available." : `Peer percentile: <b>${fmt(r.peer, 2)}</b> among ${r.peers} entries. Higher is better.`} ${r.km != null ? "Mean odometer: " + int(r.km) + " km." : ""}</p>
+      `<p>${sourceKey(c.s)} · ${outcomes[c.s]} · age ${c.age}</p><h3 class="bignum">${shown}</h3>
+ <p><b class="direction">Lower rates are better.</b> ${published ? "Published rate" : r.n ? "Rate from counts" : "Reported rate"}
+ ${difference({ value: r[metric], baseline: stats, lower: true, ...scaleInfo })}${stats.n > 1 ? " vs model mean" : ""}.</p>
+ <p>${stats.n ? "Model mean · same source, report and age group" : "No individual model results in this group."}${stats.n ? compactStats({ stats, ...scaleInfo }) : ""} ${page === "rates" && r.n && rates.min ? "Minimum " + int(rates.min) + " tests." : ""} ${c.s === "adac" ? "" : "pp = percentage points."}</p>
+ <p>${r.n ? `${int(r.x)} failures in ${int(r.n)} tests. 95% Wilson interval: <b>${r.interval.map((x) => pct(x, 2)).join("–")}</b>. ${published ? "Rate from counts: " + rate(r) + "." : "The source reports " + pct(r.value) + " after rounding."}` : "Published rate. Model counts are unavailable, so no interval can be calculated."}</p>
+ <p>${r.peer == null ? "No percentile available." : `Peer percentile: <b>${fmt(r.peer, 2)} / 100</b> among ${r.peers} entries. Higher is better.`} ${r.km != null ? "Mean odometer: " + int(r.km) + " km." : ""}</p>
  <p>Published label: ${esc(r.original)}<br>Registered: ${c.first === c.last ? c.first : c.first + "–" + c.last + " (approx.)"}<br>${cite(c)}</p>
  ${p ? `<div class="callout">${p.used.includes(r) ? (p.rank ? "Included in the current score calculation." : "Meets the current row filters.") : "Outside the currently weighted observations."} ${p.rank ? "Current score: " + fmt(p.score) + "." : exclusion(p)}</div><div class="actions" style="margin-top:16px">${button("focus", "View ranking", "rank", "primary", `data-i="${r.m.i}"`)}${button("one", "Age profile", "insights", "", `data-i="${r.m.i}"`)}${addBtn(r.m.i, true)}</div>` : "<p>Not an individual series. Excluded from model results.</p>"}`,
     );
+  }
+  /** Match the reference pool to the actual score; never rank across matched groups. */
+  function referenceFor({ ranking, block = [] }) {
+    return E.reference({
+      block,
+      profiles: o.strict && block.length ? block : ranking.profiles.values(),
+    });
+  }
+  /** Return the ranked competitors only, excluding unmatched singletons. */
+  function groupOf({ ranking, profile }) {
+    return ranking.groups.find((b) => b.includes(profile)) || [];
+  }
+  /** Display a signed difference in the measure's own units, reversing favour for rates. */
+  function difference({ value, baseline, lower = false, digits = 1, unit = "points" }) {
+    if (!Number.isFinite(value) || !baseline || baseline.n < 2) return "";
+    const diff = value - baseline.mean;
+    const same = Math.abs(diff) < 0.5 * 10 ** -digits;
+    const amount = same ? fmt(0, digits) : (diff > 0 ? "+" : "−") + fmt(Math.abs(diff), digits);
+    const kind = same ? "" : (lower ? diff < 0 : diff > 0) ? "plus" : "minus";
+    const text = same
+      ? "At the mean to the precision shown"
+      : `${fmt(Math.abs(diff), digits)} ${unit} ${diff > 0 ? "above" : "below"} the mean · ${kind === "plus" ? "more" : "less"} favourable`;
+    return `<span class="offset ${kind}" aria-label="${esc(text)}" ${tipAttr(text)}>${amount}</span>`;
+  }
+  /** Leave missing source scores blank rather than styling an assumption as evidence. */
+  function scoreCell({ value, baseline }) {
+    return value == null
+      ? '<span aria-label="No score">—</span>'
+      : `<span class="metricnum">${fmt(value)}</span>${difference({ value, baseline })}`;
+  }
+  /** Descriptive statistics for all eligible models, independent of paging and shortlist. */
+  function summaryBar({ stats, label, digits = 1, suffix = "", spread = "", topic = "benchmark" }) {
+    if (!stats.n) return "";
+    return `<div class="baseline">
+      <span class="bench-label"><strong>${label}</strong> · ${int(stats.n)} ${stats.n === 1 ? "model" : "models"} ${hint(topic)}</span>
+      <span>Mean <strong>${fmt(stats.mean, digits)}${suffix}</strong></span>
+      <span>Median <strong>${fmt(stats.median, digits)}${suffix}</strong></span>
+      <span>SD <strong>${stats.sd == null ? "—" : fmt(stats.sd, digits) + spread}</strong> ${hint("stats")}</span></div>`;
+  }
+  /** Render the shortlist against the full reference population for the requested block. */
+  function compareTable({ profiles, block, groupNumber = null }) {
+    const stats = referenceFor({ ranking: result, block });
+    const labels = [
+      "Model",
+      "Rank · 1 is best",
+      "Score / 100",
+      ...src.map(
+        (s) => srcName[s] + " · " + (result.share[s] ? pct(100 * result.share[s], 1) : "0% weight"),
+      ),
+      "Coverage",
+      "Rows used",
+    ];
+    const heads = [
+      "Model",
+      'Rank <span class="srchead">1 is best</span>',
+      "Overall " + hint("scorekey") + '<span class="srchead">Score / 100</span>',
+      ...src.map(
+        (s) =>
+          sourceKey(s) +
+          " " +
+          hint(s) +
+          `<span class="srchead">${result.share[s] ? pct(100 * result.share[s]) + " weight" : "Not weighted"}</span>`,
+      ),
+      "Coverage " + hint("rowcount") + '<span class="srchead">Weight observed</span>',
+      "Rows used " + hint("cohorts") + `<span class="srchead">Min. ${o.cohorts}</span>`,
+    ];
+    const rows = profiles.map((p) => {
+      const cells = [
+        modelLink(p.m.i),
+        p.rank
+          ? `<b>${p.rank}</b> of ${p.size}`
+          : `<span class="noresult">Unranked</span><small class="rankwhy">${esc(exclusion(p))}</small>`,
+        scoreCell({ value: p.score, baseline: stats.score }) +
+          (p.rank && p.missing.length ? '<small class="short">Includes assumed 50</small>' : ""),
+        ...src.map(
+          (s) =>
+            scoreCell({ value: p.part[s].raw, baseline: stats[s] }) +
+            (p.part[s].raw == null && p.share[s] && p.rank
+              ? '<small class="short">50 assumed</small>'
+              : ""),
+        ),
+        p.active.length
+          ? pct(p.coverage * 100) +
+            `<small>${p.known.length} of ${p.active.length} ${p.active.length === 1 ? "source" : "sources"}</small>`
+          : "—",
+        int(p.used.length),
+      ];
+      return (
+        "<tr>" +
+        cells
+          .map(
+            (cell, i) =>
+              `<td${i ? ` data-label="${esc(labels[i])}"` : ' class="modelcell"'}>${cell}</td>`,
+          )
+          .join("") +
+        "</tr>"
+      );
+    });
+    const summary = ["score", ...src]
+      .map((s, i) => {
+        const b = stats[s];
+        return `<td data-label="${i ? srcName[s] : "Overall"}">${
+          b.n
+            ? `${fmt(b.mean)} <span class="sdnum">SD ${fmt(b.sd)}</span>
+         <small>Median ${fmt(b.median)}<span class="statsep"> · </span><span class="count">N ${int(b.n)}</span></small>`
+            : "—"
+        }</td>`;
+      })
+      .join("");
+    const title = !o.strict
+      ? ""
+      : groupNumber
+        ? `<h3>Matched group ${groupNumber} · ${block.length} models</h3>`
+        : "<h3>Unranked · source results only</h3>";
+    return `<div class="comparison">${title}<div class="scroll"><table aria-label="Scores compared with reference models">
+      <thead><tr>${heads.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead>
+      <tbody>${rows.join("")}</tbody>
+      <tfoot><tr><th scope="row" class="stub">Model mean ${hint("stats")}<small>${groupNumber ? "Within group" : "By column"}</small></th>
+        <td class="skipstat"></td>${summary}<td class="skipstat" colspan="2"></td>
+      </tr></tfoot>
+    </table></div></div>`;
+  }
+  /** Keep ranking scores and their benchmarks independent of the raw plot controls. */
+  function scorePanel() {
+    const chosen = picks.map((id) => result.profiles.get(id));
+    const blocks = [];
+    if (!o.strict) blocks.push(compareTable({ profiles: chosen, block: result.groups[0] || [] }));
+    else {
+      result.groups.forEach((block, index) => {
+        const profiles = chosen.filter((p) => block.includes(p));
+        if (profiles.length) blocks.push(compareTable({ profiles, block, groupNumber: index + 1 }));
+      });
+      const unranked = chosen.filter((p) => p.rank == null);
+      if (unranked.length) blocks.push(compareTable({ profiles: unranked, block: [] }));
+    }
+    const scope = o.strict
+      ? "Matched groups are separate. Unranked rows use all available models for each source."
+      : "Overall: all ranked models. Each source: all models with a result, even if unranked. Ages can differ.";
+    return `<section class="panel pad stack scorepanel">
+      <div class="benchhead"><h2>Reliability scores ${hint("scorekey")}</h2>
+        <div class="settings">Ages ${o.lo}–${o.hi} · latest reports · ${int(o.tests)}+ tests where known · ${o.strict ? "matched" : "broad"} ranking · <a href="#rank">Adjust weights &amp; filters</a></div>
+      </div>
+      <div class="guidekey"><strong class="positive">Higher scores are better (0–100).</strong>
+        <span>Lower breakdown or inspection failure rates relative to cars of the same age earn higher scores.</span>
+        <span><b>+</b> above the mean · <b>−</b> below it (points)</span></div>
+      <p class="bench-note">Each source score averages the model’s age-group percentiles. The overall score combines them using your weights. <b>50</b> is the midpoint. <b>90</b> is a strong relative score, not a 90% pass rate.</p>
+      ${blocks.join("")}
+      <p class="bench-note"><b>SD</b> = standard deviation (spread). <b>N</b> = model count. ${scope} ${hint("benchmark")}</p>
+      <p class="bench-note">${
+        !result.active.length
+          ? "All weights are zero. Give a source a positive weight to rank models."
+          : "Coverage is the share of weight backed by data. Rows count age groups in weighted sources."
+      }
+        ${!o.strict && result.active.length ? "A missing weighted source scores an assumed 50 if the car qualifies." : ""}
+        ${hint("rowcount")}</p>
+      </section>`;
+  }
+  /** Summarise model results without confusing tests (sample size) with model count. */
+  function compactStats({ stats, digits = 1, suffix = "", spread = "" }) {
+    if (!stats.n) return "—";
+    return `<span class="ratebench"><b>${fmt(stats.mean, digits)}${suffix}</b> · SD ${stats.sd == null ? "—" : fmt(stats.sd, digits) + spread}
+      <small>Median ${fmt(stats.median, digits)}${suffix} · N ${int(stats.n)}</small></span>`;
+  }
+  /** Keep point estimates and their spread in the appropriate source units. */
+  function measure({ source, peer = false }) {
+    if (peer) return { digits: 1, suffix: "", spread: "", unit: "points" };
+    return source === "adac"
+      ? { digits: 1, suffix: " / 1,000", spread: " / 1,000", unit: "per 1,000 vehicles" }
+      : { digits: 2, suffix: "%", spread: " pp", unit: "percentage points" };
+  }
+  /** Compare only within a report and age, even when several reports appear together. */
+  function observedTable({ cohorts, sets, historical = false }) {
+    const peer = cmp.mode === "peer";
+    const source = cohorts[0].s;
+    const scale = measure({ source, peer });
+    const direction = peer
+      ? "Peer percentiles (0–100) · higher is better."
+      : source === "adac"
+        ? "Breakdowns per 1,000 vehicles · lower is better."
+        : "Rates (%) · lower is better. SD and differences are in percentage points (pp).";
+    const intro = `<p class="bench-note"><b class="direction">${direction}</b>
+      +/− compares each result with the mean for all individual models of that age in that report.
+      N counts models. ${hint(peer ? "peer" : "ratekey")}</p>`;
+    const head = [
+      ...(historical ? ["Observed", "Report"] : []),
+      "Age",
+      "Model mean " + hint("stats"),
+      ...sets.map((a) => esc(a.m.name)),
+    ];
+    const rows = cohorts.map((c, i) => {
+      const stats = E.cohortStats({ context: c, metric: peer ? "peer" : "rate" });
+      return [
+        ...(historical ? [c.year, c.report] : []),
+        c.age,
+        compactStats({ stats, ...scale }),
+        ...sets.map((a) => {
+          const r = a.rows[i];
+          if (!r || (peer && r.peer == null)) return "—";
+          return (
+            button(
+              "point",
+              peer ? fmt(r.peer) : rate(r),
+              "",
+              "bare",
+              `data-c="${c.index}" data-i="${a.m.i}"`,
+            ) +
+            difference({ value: peer ? r.peer : r.rate, baseline: stats, lower: !peer, ...scale }) +
+            (r.n ? `<small>${int(r.x)} failed / ${int(r.n)} tests</small>` : "")
+          );
+        }),
+      ];
+    });
+    return intro + table(head, rows, "by-age");
   }
   function comparePage() {
     const sourcePanels = order.map((s) => {
@@ -3044,43 +3747,22 @@ const Engine = (() => {
       ) +
       `<section class="panel pad flow"><div class="spread actions"><div class="tags">${picks.map((id, i) => `<span class="chip">${dot(palette[i])}${esc(db.models[id].name)}${button("pin", "", "close", "iconbtn", `data-i="${id}" aria-label="Remove ${esc(db.models[id].name)}"`)}</span>`).join("") || "No cars selected"}</div>
  <div class="row">${savedComparison?.length ? button("restorePicks", "Restore comparison", "compare", "link") : ""}${button("examples", "Examples", "reset", "link")}${button("clearPicks", "Clear", "", "link")}</div></div>
- <div class="spread actions">${seg(
-   "compareMode",
-   [
-     ["raw", "Observed rates"],
-     ["peer", "Peer percentiles"],
-   ],
-   cmp.mode,
-   "Compare metric",
- )}
- <div class="row">${check("common", cmp.match, "Shared cohorts only")}${hint("matched")}</div></div>
- <p class="small">${cmp.mode === "raw" ? "Lower is better. Units differ between sources." : "Higher is better. Percentiles use published rates, including ties."} These age groups describe different vehicles, not the same cars followed over time. The plots use all available ages in each selected report.</p></section>` +
+ </section>` +
       (!picks.length
         ? `<div class="panel pad">${empty("Select a model to get started.", button("choose", "Choose cars", "plus"))}</div>`
-        : `<section class="panel pad stack"><h2>Current ranking settings ${hint("score")}</h2>${table(
+        : scorePanel() +
+          `<section class="panel pad stack"><div class="spread actions"><h2>Results by age ${hint("compare")}</h2>
+          ${seg(
+            "compareMode",
             [
-              "Model",
-              "Rank",
-              "Score",
-              ...src.map((s) => srcName[s] + " " + hint(s)),
-              "Observed weight",
-              "Rows",
+              ["raw", "Observed rates"],
+              ["peer", "Peer percentiles"],
             ],
-            picks.map((id) => {
-              const p = result.profiles.get(id);
-              return [
-                modelLink(id),
-                p.rank
-                  ? `${p.rank} / ${p.size}${o.strict ? " · group " + (result.groups.findIndex((g) => g.includes(p)) + 1) : ""}`
-                  : "Unranked",
-                fmt(p.score),
-                ...src.map((s) => fmt(p.part[s].raw)),
-                pct(p.coverage * 100),
-                p.used.length,
-              ];
-            }),
+            cmp.mode,
+            "Compare metric",
           )}
- <p class="small">Mean peer percentiles · latest reports · ages ${o.lo}–${o.hi} · ${o.strict ? "compare ranks within a group only" : "broad ranking with missing-source assumptions"}. Older report choices below do not change these scores.</p></section>` +
+ <div class="row">${check("common", cmp.match, "Shared cohorts only")}${hint("matched")}</div></div>
+ <p class="small"><b class="direction">${cmp.mode === "raw" ? "Lower rates are better." : "Higher percentiles are better."}</b> These controls apply to the charts and tables below. The scores above use your ranking settings. Age groups can represent different vehicles.</p></section>` +
           sourcePanels
             .map(({ s, report, all, cohorts, sets, rows }) => {
               const key = "compare-" + s;
@@ -3090,24 +3772,7 @@ const Engine = (() => {
      rows.length
        ? pickLegend() +
          lines({ key, sets, cohorts, rows, s }) +
-         `<details><summary>Values and sample sizes</summary>${table(
-           ["Age", ...sets.map((a) => esc(a.m.name))],
-           cohorts.map((c, i) => [
-             c.age,
-             ...sets.map((a) => {
-               const r = a.rows[i];
-               return r
-                 ? button(
-                     "point",
-                     cmp.mode === "raw" ? rate(r) : fmt(r.peer),
-                     "",
-                     "bare",
-                     `data-c="${c.index}" data-i="${a.m.i}"`,
-                   ) + (r.n ? " <small>" + int(r.x) + " / " + int(r.n) + " failed</small>" : "")
-                 : "—";
-             }),
-           ]),
-         )}</details>`
+         `<details class="rate-table"><summary>Values, model averages and sample sizes</summary>${observedTable({ cohorts, sets })}</details>`
        : empty(
            cmp.match
              ? "No age in this report covers all selected models. Turn off shared cohorts to view individual results."
@@ -3238,6 +3903,14 @@ const Engine = (() => {
       );
       return;
     }
+    const rateStats = E.cohortStats({ context: c, metric: "rate", minimum: rates.min });
+    const scaleInfo = measure({ source: c.s });
+    $("ratePlot").innerHTML += summaryBar({
+      stats: rateStats,
+      label: `Age ${c.age}${counted && rates.min ? " · at least " + int(rates.min) + " tests" : ""}`,
+      ...scaleInfo,
+      topic: "ratekey",
+    });
     const width = 1090,
       h = 112 + list.length * 35,
       pad = 216,
@@ -3266,16 +3939,19 @@ const Engine = (() => {
     });
     $("ratePlot").innerHTML +=
       chart("wilson", width, h, body, title + " · report " + c.report) +
-      `<details><summary>Data behind this plot · ${list.length} rows</summary>${table(
+      `<details><summary>Data behind this plot · ${list.length} rows</summary>
+      <p class="bench-note"><b class="direction">Lower rates and higher percentiles are better.</b> Differences from the mean are ${c.s === "adac" ? "per 1,000 vehicles" : "in percentage points (pp)"}. ${counted ? "95% limits describe one model’s rate. SD compares models." : ""} ${hint("ratekey")}</p>${table(
         [
           "Model",
-          "Rate",
+          "Rate · lower is better",
+          c.s === "adac" ? "vs mean / 1,000" : "vs mean (pp)",
           ...(counted ? ["Lower 95%", "Upper 95%", "Failures", "Tests"] : []),
-          "Peer percentile",
+          "Percentile · higher is better " + hint("peer"),
         ],
         list.map((r) => [
           modelLink(r.m.i),
           rate(r),
+          difference({ value: r.rate, baseline: rateStats, lower: true, ...scaleInfo }) || "—",
           ...(counted ? [...r.interval.map((v) => pct(v, 2)), int(r.x), int(r.n)] : []),
           fmt(r.peer),
         ]),
@@ -3394,14 +4070,14 @@ const Engine = (() => {
       area = $("analysis");
     if (a.mode === "heat") {
       const contexts = inReport(a.s, a.y);
-      let list = db.series
-        .filter(match)
+      const eligible = db.series
         .map((m) => {
           const series = contexts.map((c) => m.rows.find((r) => r.c === c && r.peer != null)),
             values = series.filter(Boolean);
           return { m, series, mean: E.mean(values.map((r) => r.peer)), count: values.length };
         })
         .filter((x) => x.count >= a.minAges);
+      const list = eligible.filter((x) => match(x.m));
       list.sort(
         (x, y) =>
           (a.sort === "coverage"
@@ -3416,8 +4092,15 @@ const Engine = (() => {
       area.innerHTML =
         `<div class="spread actions"><div><h2>${srcName[a.s]} percentiles by age ${hint("heat")}</h2><p class="tipline">${cite(contexts[0])} · showing ${Math.min(a.limit, list.length)} of ${list.length} matching models</p></div><div class="legend">${heatLegend()}</div></div>` +
         (list.length
-          ? table(
-              ["Model / age", ...contexts.map((c) => c.age), "Mean", "Ages"],
+          ? summaryBar({
+              stats: E.describe({ values: eligible.map((x) => x.mean) }),
+              label:
+                "All model averages · at least " + a.minAges + (a.minAges === 1 ? " age" : " ages"),
+              topic: "heat",
+            }) +
+            `<p class="bench-note"><b class="direction">Higher percentiles are better (0–100).</b> “Row mean” averages the available percentiles. “Ages” counts the cells used. The summary above counts each eligible model once.</p>` +
+            table(
+              ["Model / age", ...contexts.map((c) => c.age), "Row mean", "Ages"],
               list
                 .slice(0, a.limit)
                 .map((x) => [
@@ -3432,7 +4115,7 @@ const Engine = (() => {
                 ]),
               "heat",
             ) +
-            `<p class="small">Mean of available age percentiles only. Select a coloured cell for the original rate. Grey cells contribute nothing to the mean.</p>`
+            `<p class="small">Select a coloured cell for the original rate. Grey cells contribute nothing to the mean.</p>`
           : empty(
               "No matching rows. Try setting Min. ages to 1 to include models with limited coverage.",
             ));
@@ -3444,6 +4127,11 @@ const Engine = (() => {
   function drawScatter({ match, area }) {
     const a = exp,
       km = a.mode === "km";
+    const paired = km
+      ? []
+      : [...result.profiles.values()]
+          .filter((p) => p.part[a.x].raw != null && p.part[a.z].raw != null)
+          .map((p) => ({ x: p.part[a.x].raw, y: p.part[a.z].raw, m: p.m, p }));
     const list = km
       ? db.rows
           .filter(
@@ -3462,9 +4150,7 @@ const Engine = (() => {
             r,
             p: result.profiles.get(r.m.i),
           }))
-      : [...result.profiles.values()]
-          .filter((p) => match(p.m) && p.part[a.x].raw != null && p.part[a.z].raw != null)
-          .map((p) => ({ x: p.part[a.x].raw, y: p.part[a.z].raw, m: p.m, p }));
+      : paired.filter((d) => match(d.m));
     const title = km
       ? `Mean odometer and ${outcomes[a.s].toLowerCase()}`
       : `${srcName[a.x]} vs ${srcName[a.z]}`;
@@ -3559,18 +4245,25 @@ const Engine = (() => {
           : ""
       }</div><p class="small">Dark outlines mark comparison cars. Select a dot for details. ${km ? "Odometer readings are descriptive, not exposure-adjusted failure rates." : "The two sources can cover different ages. A percentile gap is not a difference in failure probabilities."}</p>`;
     if (!km)
-      area.innerHTML += `<details><summary>Largest differences between sources</summary>${table(
-        ["Model", srcName[a.x] + " · age", srcName[a.z] + " · age", "Absolute gap"],
-        [...list]
-          .sort((u, v) => Math.abs(v.y - v.x) - Math.abs(u.y - u.x))
-          .slice(0, 25)
-          .map((d) => [
-            modelLink(d.m.i),
-            fmt(d.x) + " · " + span(d.p.part[a.x].set),
-            fmt(d.y) + " · " + span(d.p.part[a.z].set),
-            fmt(Math.abs(d.y - d.x)),
-          ]),
-      )}</details>`;
+      area.innerHTML += `<details><summary>Largest differences between sources</summary>
+        <p class="bench-note"><b class="direction">Higher source scores are better.</b> A larger gap means the sources disagree more. It does not tell you which car is more reliable. The summary covers all models scored by both sources, before search and display limits.</p>
+        ${summaryBar({
+          stats: E.describe({ values: paired.map((d) => Math.abs(d.y - d.x)) }),
+          label: "Absolute gap in points",
+          topic: "scatter",
+        })}
+        ${table(
+          ["Model", srcName[a.x] + " score · age", srcName[a.z] + " score · age", "Absolute gap"],
+          [...list]
+            .sort((u, v) => Math.abs(v.y - v.x) - Math.abs(u.y - u.x))
+            .slice(0, 25)
+            .map((d) => [
+              modelLink(d.m.i),
+              fmt(d.x) + " · " + span(d.p.part[a.x].set),
+              fmt(d.y) + " · " + span(d.p.part[a.z].set),
+              fmt(Math.abs(d.y - d.x)),
+            ]),
+        )}</details>`;
   }
   function dataPage() {
     const contexts = db.contexts.filter((c) => !raw.s || c.s === raw.s);
@@ -3601,7 +4294,8 @@ const Engine = (() => {
    choose("dataShow", [25, 50, 100, 250], raw.show, "Rows per page") +
    button("resetData", "Reset filters", "reset", "link")
  }</div>
- <p class="sub">Rates retain published units and rounding. Select a value to view the underlying counts, benchmark and source link. Exports include all matching rows.</p>
+ <p class="guidekey"><strong>Lower published rates are better. Higher percentiles are better.</strong> Compare each rate with its own row’s model mean. ${hint("ratekey")}</p>
+ <p class="bench-note">Each mean uses the published rates for individual models in the same source, report and age group. SD is in percentage points (pp) or breakdowns per 1,000. Select a rate for counts and source details. Exports include all matching rows.</p>
  <div id="evidence" style="margin-top:15px"></div></section>`;
     renderData();
   }
@@ -3648,11 +4342,16 @@ const Engine = (() => {
       ["Source", "s"],
       ["Report", "year"],
       ["Age", "age"],
-      ["Published", "rate"],
-      ["Peer", "peer"],
+      ["Published rate", "rate"],
+      ["Percentile / 100", "peer"],
       ["Tests", "count"],
       ["Mean km", "km"],
     ].map(([a, b]) => sortHead(a, b, h));
+    head.splice(5, 0, "Model mean " + hint("stats"));
+    const references = new Map();
+    for (const { c } of rows) {
+      if (!references.has(c)) references.set(c, E.cohortStats({ context: c, metric: "value" }));
+    }
     $("evidence").innerHTML = q.length
       ? pages(h, q.length) +
         table(
@@ -3671,6 +4370,7 @@ const Engine = (() => {
               "link",
               `data-c="${r.c.index}" data-i="${r.m.i}"`,
             ),
+            compactStats({ stats: references.get(r.c), ...measure({ source: r.c.s }) }),
             fmt(r.peer),
             int(r.n),
             int(r.km),
@@ -3717,8 +4417,34 @@ const Engine = (() => {
         })
         .join("")}</div>
  <section class="panel pad method" style="margin-top:18px"><h2>How to read the results</h2>
- <details open><summary>From a published rate to a score</summary>
- <p>${terms.peer[1]} Cohort means use the original published rates for ranking, not the unrounded Finnish count ratios. Grouped labels are retained in the peer benchmark but excluded from individual rankings.</p><p>${terms.weights[1]} ${terms.strict[1]}</p><p>${terms.age[1]} ${terms.cohorts[1]}</p><p>${terms.total[1]}</p>${check("cleanBench", !keepTotal, "Exclude Cupra subtotal from the peer benchmark")}</details>
+ <details open><summary>How to read the tables ${hint("stats")}</summary>
+ ${table(
+   ["Measure", "How to interpret it"],
+   [
+     [
+       "Score or percentile",
+       "Higher is better (0–100). A score of 80 is a strong relative result, not an 80% chance of passing an inspection.",
+     ],
+     [
+       "Rank",
+       "1 is best. An unranked car has insufficient comparable evidence under the current settings. A dash means no value, never a zero.",
+     ],
+     [
+       "Observed or published rate",
+       "Lower is better. Compare each model with the same age and report. ADAC counts breakdowns per 1,000 vehicles. Traficom and TÜV report percentages.",
+     ],
+     ["Mean, median and SD", terms.stats[1]],
+     [
+       "Difference (+/−)",
+       "Model result minus its mean, using unrounded values. A score of 65 against 50 is +15 points (better). A failure rate of 4% against 6% is −2 percentage points (also better). Green indicates the more favourable direction, amber the less favourable one.",
+     ],
+     ["Coverage and rows", terms.rowcount[1]],
+   ],
+   "keytable",
+ )}
+ <p>${terms.benchmark[1]} Each model counts once. An SD compares models; it is not a confidence interval. ${hint("benchmark")}</p></details>
+ <details><summary>From a published rate to a score</summary>
+ <p>${terms.peer[1]} Percentiles use the published rates for ranking, not the unrounded Finnish count ratios. Grouped labels are retained in the peer benchmark but excluded from individual rankings.</p><p>${terms.weights[1]} ${terms.strict[1]}</p><p>${terms.age[1]} ${terms.cohorts[1]}</p><p>${terms.total[1]}</p>${check("cleanBench", !keepTotal, "Exclude Cupra subtotal from the peer benchmark")}</details>
  <details><summary>Why can two sources disagree?</summary><p>Roadside assistance, defects at inspection and failed inspections measure different events. A series can have few failed inspections and still need roadside assistance. They can also represent different generations, climates and mileages.</p><p>${terms.missing[1]} The score range only varies missing active sources. The rank range counts competitors that must or could score strictly higher. Neither describes lifetime, annual repair costs or the risk for a particular vehicle.</p></details>
  <details><summary>Wilson intervals · worked example</summary><p>${terms.wilson[1]}</p><p>${esc(pointText(example)).replaceAll("\n", "<br>")}</p>${button("help", "Formula and example", "info", "link", 'data-key="wilson"')} ${link("https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm", "Statistical reference")}</details>
  <details id="electric"><summary>Electric, plug-in hybrid and hybrid models</summary>${powerPanel()}</details>
@@ -3811,26 +4537,7 @@ const Engine = (() => {
    rows.length
      ? pickLegend() +
        lines({ key: "compare-history", sets, cohorts, rows, s: hist.s, historical: true }) +
-       table(
-         ["Observed", "Report", "Age", ...sets.map((a) => esc(a.m.name))],
-         cohorts.map((c, i) => [
-           c.year,
-           c.report,
-           c.age,
-           ...sets.map((a) => {
-             const r = a.rows[i];
-             return r
-               ? button(
-                   "point",
-                   cmp.mode === "raw" ? rate(r) : fmt(r.peer),
-                   "",
-                   "bare",
-                   `data-c="${c.index}" data-i="${a.m.i}"`,
-                 )
-               : "—";
-           }),
-         ]),
-       )
+       observedTable({ cohorts, sets, historical: true })
      : empty(
          "No observations match this combination. Try another cohort or turn off shared cohorts.",
        )
